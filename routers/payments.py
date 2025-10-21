@@ -1,0 +1,14 @@
+from fastapi import APIRouter
+
+router = APIRouter(
+    prefix="/payments",
+    tags=["Payments"]
+)
+
+@router.get("/")
+def get_payments():
+    return {"message": "Payments endpoint çalışıyor"}
+
+@router.post("/")
+def create_payment():
+    return {"message": "Yeni payment oluşturuldu (dummy)"}
